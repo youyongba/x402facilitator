@@ -1,0 +1,13 @@
+node_modules/
+logs/
+*.log
+*.sqlite
+*.sqlite3
+*.db
+.DS_Store
+
+# 环境配置：仅保留 *.example 模板，真实配置一律不入库
+.env
+.env.*
+!.env.example
+!.env.*.example

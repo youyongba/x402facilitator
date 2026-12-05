@@ -1,0 +1,23 @@
+{
+  "name": "x402-base-facilitator-express",
+  "version": "1.0.0",
+  "description": "Self-hosted x402 Facilitator integrated with Express for Base Mainnet payments",
+  "type": "module",
+  "main": "src/server.js",
+  "engines": {
+    "node": ">=20.18.0"
+  },
+  "scripts": {
+    "start": "NODE_ENV=production node scripts/launch.mjs src/server.js",
+    "dev": "NODE_ENV=development node scripts/launch.mjs --watch src/server.js",
+    "check:compat": "node scripts/launch.mjs scripts/check-compat.js",
+    "test": "node scripts/launch.mjs scripts/test-e2e.js"
+  },
+  "dependencies": {
+    "@x402-sovereign/core": "^0.4.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "viem": "^2.23.0",
+    "x402-express": "^1.2.0"
+  }
+}
